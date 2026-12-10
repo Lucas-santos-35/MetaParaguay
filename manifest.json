@@ -1,0 +1,25 @@
+{
+"name": "META 2.800 — Gestão Financeira & Futuro Parfums",
+"short_name": "META 2.800",
+"description": "Controle simples de renda, gastos, escala 12x36 Prodemge e reserva Futuro Parfums.",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#F7F7F5",
+"theme_color": "#F7F7F5",
+"icons": [
+{
+"src": "https://placehold.co/192x192/18181B/B8934A?text=2.8K",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "https://placehold.co/512x512/18181B/B8934A?text=2.8K",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
